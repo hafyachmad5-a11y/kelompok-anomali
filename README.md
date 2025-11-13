@@ -1,0 +1,2 @@
+# kelompok-anomali
+e - ktp
